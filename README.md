@@ -1,11 +1,11 @@
-# Measuring Revision: Stylometric Evidence from Richard Crashaw's Early and Posthumous Editions
+# Measuring Revision: Stylometric Evidence from Richard Crashaw's Early and Later Editions
 
 This repository contains selected reproducibility materials, corpus metadata,
 final analysis scripts, and canonical derived outputs supporting the MSc Data
 Science (Digital Humanities) research project:
 
 **Measuring Revision: Stylometric Evidence from Richard Crashaw's Early and
-Posthumous Editions**
+Later Editions**
 
 Durham University, 2026.
 
